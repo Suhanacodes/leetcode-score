@@ -47,6 +47,7 @@
 | [0202-happy-number](https://github.com/Suhanacodes/leetcode-score/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Suhanacodes/leetcode-score/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Suhanacodes/leetcode-score/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/Suhanacodes/leetcode-score/tree/master/0392-is-subsequence) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Suhanacodes/leetcode-score/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -113,6 +114,7 @@
 | [0118-pascals-triangle](https://github.com/Suhanacodes/leetcode-score/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Suhanacodes/leetcode-score/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Suhanacodes/leetcode-score/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/Suhanacodes/leetcode-score/tree/master/0392-is-subsequence) |
 ## String
 |  |
 | ------- |
@@ -120,6 +122,7 @@
 | [0058-length-of-last-word](https://github.com/Suhanacodes/leetcode-score/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Suhanacodes/leetcode-score/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Suhanacodes/leetcode-score/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/Suhanacodes/leetcode-score/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/Suhanacodes/leetcode-score/tree/master/0412-fizz-buzz) |
 ## Quicksort
 |  |
