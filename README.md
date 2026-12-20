@@ -72,6 +72,7 @@
 | [0507-perfect-number](https://github.com/Suhanacodes/leetcode-score/tree/master/0507-perfect-number) |
 | [2235-add-two-integers](https://github.com/Suhanacodes/leetcode-score/tree/master/2235-add-two-integers) |
 | [2652-sum-multiples](https://github.com/Suhanacodes/leetcode-score/tree/master/2652-sum-multiples) |
+| [2769-find-the-maximum-achievable-number](https://github.com/Suhanacodes/leetcode-score/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Suhanacodes/leetcode-score/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Binary Search
 |  |
