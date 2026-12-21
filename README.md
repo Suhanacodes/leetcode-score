@@ -32,7 +32,7 @@
 | [1920-build-array-from-permutation](https://github.com/Suhanacodes/leetcode-score/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Suhanacodes/leetcode-score/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Suhanacodes/leetcode-score/tree/master/2149-rearrange-array-elements-by-sign) |
-## Two Pointers
+## Two Pointers problems 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Suhanacodes/leetcode-score/tree/master/0015-3sum) |
