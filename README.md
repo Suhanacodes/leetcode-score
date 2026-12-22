@@ -27,6 +27,7 @@
 | [0414-third-maximum-number](https://github.com/Suhanacodes/leetcode-score/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Suhanacodes/leetcode-score/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/Suhanacodes/leetcode-score/tree/master/0704-binary-search) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Suhanacodes/leetcode-score/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Suhanacodes/leetcode-score/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1480-running-sum-of-1d-array](https://github.com/Suhanacodes/leetcode-score/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Suhanacodes/leetcode-score/tree/master/1672-richest-customer-wealth) |
@@ -72,6 +73,7 @@
 | [0268-missing-number](https://github.com/Suhanacodes/leetcode-score/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Suhanacodes/leetcode-score/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Suhanacodes/leetcode-score/tree/master/0507-perfect-number) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Suhanacodes/leetcode-score/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/Suhanacodes/leetcode-score/tree/master/2235-add-two-integers) |
 | [2652-sum-multiples](https://github.com/Suhanacodes/leetcode-score/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Suhanacodes/leetcode-score/tree/master/2769-find-the-maximum-achievable-number) |
