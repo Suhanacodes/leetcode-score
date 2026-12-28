@@ -22,6 +22,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Suhanacodes/leetcode-score/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Suhanacodes/leetcode-score/tree/master/0128-longest-consecutive-sequence) |
 | [0189-rotate-array](https://github.com/Suhanacodes/leetcode-score/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/Suhanacodes/leetcode-score/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Suhanacodes/leetcode-score/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Suhanacodes/leetcode-score/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Suhanacodes/leetcode-score/tree/master/0268-missing-number) |
@@ -89,6 +90,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Suhanacodes/leetcode-score/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Suhanacodes/leetcode-score/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/Suhanacodes/leetcode-score/tree/master/0704-binary-search) |
 ## Bit Manipulation
@@ -158,6 +160,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Suhanacodes/leetcode-score/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Suhanacodes/leetcode-score/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Suhanacodes/leetcode-score/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Suhanacodes/leetcode-score/tree/master/0724-find-pivot-index) |
@@ -174,4 +177,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Suhanacodes/leetcode-score/tree/master/0128-longest-consecutive-sequence) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Suhanacodes/leetcode-score/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
