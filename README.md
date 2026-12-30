@@ -81,6 +81,7 @@
 | [0070-climbing-stairs](https://github.com/Suhanacodes/leetcode-score/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Suhanacodes/leetcode-score/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Suhanacodes/leetcode-score/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/Suhanacodes/leetcode-score/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Suhanacodes/leetcode-score/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Suhanacodes/leetcode-score/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Suhanacodes/leetcode-score/tree/master/0507-perfect-number) |
@@ -116,6 +117,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Suhanacodes/leetcode-score/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/Suhanacodes/leetcode-score/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Suhanacodes/leetcode-score/tree/master/0412-fizz-buzz) |
 | [1920-build-array-from-permutation](https://github.com/Suhanacodes/leetcode-score/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Suhanacodes/leetcode-score/tree/master/1929-concatenation-of-array) |
@@ -187,4 +189,8 @@
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Suhanacodes/leetcode-score/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/Suhanacodes/leetcode-score/tree/master/0713-subarray-product-less-than-k) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Suhanacodes/leetcode-score/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
