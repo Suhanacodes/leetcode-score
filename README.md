@@ -10,6 +10,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Suhanacodes/leetcode-score/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Suhanacodes/leetcode-score/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Suhanacodes/leetcode-score/tree/master/0031-next-permutation) |
+| [0036-valid-sudoku](https://github.com/Suhanacodes/leetcode-score/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Suhanacodes/leetcode-score/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Suhanacodes/leetcode-score/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Suhanacodes/leetcode-score/tree/master/0054-spiral-matrix) |
@@ -64,6 +65,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Suhanacodes/leetcode-score/tree/master/0013-roman-to-integer) |
+| [0036-valid-sudoku](https://github.com/Suhanacodes/leetcode-score/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/Suhanacodes/leetcode-score/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Suhanacodes/leetcode-score/tree/master/0128-longest-consecutive-sequence) |
 | [0202-happy-number](https://github.com/Suhanacodes/leetcode-score/tree/master/0202-happy-number) |
@@ -125,6 +127,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Suhanacodes/leetcode-score/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Suhanacodes/leetcode-score/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Suhanacodes/leetcode-score/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Suhanacodes/leetcode-score/tree/master/0073-set-matrix-zeroes) |
